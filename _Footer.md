@@ -26,7 +26,7 @@ Task2.4:list the inputs ,outputs of the system and represents black box model
 
 Inputs	Outputs
 
-1.Battery.	Machine works
+|1.Battery.|	Machine works|
 2.Controls.	Movement
 3.Senser	pH vale
 
