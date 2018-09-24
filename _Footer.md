@@ -26,7 +26,7 @@ Task2.4:list the inputs ,outputs of the system and represents black box model
 
 Inputs	Outputs
 
-|1.Battery.|	Machine works|
+1.Battery.	Machine works
 2.Controls.	Movement
 3.Senser	pH vale
 
@@ -53,12 +53,6 @@ Dump waste
 
 Task2.6:Completethe morphological chart by exploring the other alternative means of achieving the subfunction
 
-Function-->Mean1-->Mean2-->Mean3-->Mean4
-1.Measuring Ph-->pH Meter-->Calorimetric Dip Test --.Red Cabbage Juice-->Litmus Paper test
-
-2.Waste Detection-->IR Sensor-->Dissolved Oxygen Sensor-->Camera -->Manually
-3.Cutting waste material--?Weed Cutter-->Herbicides-->Cutting Manually-->Tillage
-4.Collecting waste materials-->Physically removing-->Machines-->Port-Bin-->Canal Cleaning device
 				
 				
 Task2.7:in the above table draw the selection path showing the concept  draw the four conceptual models below.
