@@ -53,7 +53,8 @@ Dump waste
 
 Task2.6:Completethe morphological chart by exploring the other alternative means of achieving the subfunction
 
-				
+	![mean table](https://user-images.githubusercontent.com/43028314/45938417-589f8500-bfe7-11e8-9348-03afbcf4052b.PNG)
+			
 				
 Task2.7:in the above table draw the selection path showing the concept  draw the four conceptual models below.
 Concept1
