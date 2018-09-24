@@ -63,10 +63,18 @@ Function-->Mean1-->Mean2-->Mean3-->Mean4
 				
 Task2.7:in the above table draw the selection path showing the concept  draw the four conceptual models below.
 Concept1
-  
+  ![capture](https://user-images.githubusercontent.com/43028314/45938304-61dc2200-bfe6-11e8-84b4-da3f4f667c21.PNG)
 Concept2
-
+![capture 2](https://user-images.githubusercontent.com/43028314/45938307-64d71280-bfe6-11e8-8d28-81117bb9407a.PNG)
 Concept3 
+![3](https://user-images.githubusercontent.com/43028314/45938308-686a9980-bfe6-11e8-854c-540c56b4850d.PNG)
+concept4
+![4](https://user-images.githubusercontent.com/43028314/45938309-6a345d00-bfe6-11e8-9a09-2ad651e5f927.PNG)
+concept5
+![5](https://user-images.githubusercontent.com/43028314/45938310-6bfe2080-bfe6-11e8-9ed4-e24885b940b4.PNG)
+
+
+
 
 	
 				
