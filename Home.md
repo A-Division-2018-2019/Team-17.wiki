@@ -93,7 +93,7 @@ Problem definition version 1.2
 Problem definition version 1.3
 
 Design an attractive boat to clean the unkal lake which should be light weight, affordable, efficient and user friendly .
-Which can collect the floating derbies and cut the weeds .The boat should make some noise to keep the aquatic animals away while cleaning so that they should not be harmed and it should show quick response and check the water purity , the boat should consume less power and should be controlling range of 100mtrs.The weight of the boat should not exceed more than 3kg and the coast of the boat should not exceed more than Rs5000/- 
+Which can collect the floating derbies and cut the weeds .The boat should make some noise to keep the aquatic animals away while cleaning so that they should not be harmed and it should show quick response , the boat should consume less power and should be controlling range of 10mtrs.The weight of the boat should not exceed more than 5kg and the cost of the boat should not exceed more than Rs5000/-. 
 
 PERTINENT INFORMATION GATHERING
 	EXISTING SOLUTIONS TO THE PROBLEM
