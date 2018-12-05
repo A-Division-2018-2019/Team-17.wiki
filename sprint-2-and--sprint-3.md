@@ -7,4 +7,35 @@
 circuit diagram:
 ![screenshot 2](https://user-images.githubusercontent.com/42837266/49489845-e1059600-f872-11e8-9baa-21001d78dc9b.png)
 
+BOM:
+
+1.Acrylic sheet (60*60)
+
+2.Foam sheet(60*30)
+
+3.nuts and bolts(32)
+
+4.Thremacol box
+
+5.motors(500 rpm*2)
+
+6.motor (30 rpm)
+
+7.conveyor belt(10*30cm)
+
+8.Arduino mega 
+
+9.relay module(2 chambered*4)
+
+10.battery(12v)
+
+11.power bank(5v)
+
+12.bluetooth(1)
+
+13.wires(30*4)
+
+14.jumping wires(male to male~10)(male to female~20)
+
+  
 
