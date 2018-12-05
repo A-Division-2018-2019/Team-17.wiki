@@ -10,8 +10,13 @@ circuit diaigram:
 floating machines that have  cutting blades that sever the stems of  plants, gather the weeds and raise them on conveyor belts
 
 BILL OF MATERIAL:
+
 1.Metal sheet(30*30)
+
 2.DC motor(2000rpm)
+
 3.1/2 inch. L clamp(2)
+
 4.slives (10cm,20cm)*2
+
 5.nuts and bolts*2
