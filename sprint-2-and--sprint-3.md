@@ -35,7 +35,7 @@ BOM:
 
 13.wires(30*4)
 
-14.jumping wires(male to male~10)(male to female~20)
+14.jumping wires(male to male-10)(male to female-20)
 
   
 
