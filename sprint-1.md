@@ -1,3 +1,13 @@
+sprint planning:
+
+1.making of the blades useing metal sheet
+
+2.Making cutter body 
+
+3.installing of cutter motor
+
+4. testing of cutters
+ 
 ![img-20181204-wa0009](https://user-images.githubusercontent.com/42837266/49423469-9d048980-f7bd-11e8-87f0-6f0e72fef752.jpg)
 <img width="288" alt="blade" src="https://user-images.githubusercontent.com/42837266/49459152-686fec80-f814-11e8-9405-787aa996f87a.PNG">
 
