@@ -37,5 +37,8 @@ BOM:
 
 14.jumping wires(male to male-10)(male to female-20)
 
+15.bread board
+
+
   
 
